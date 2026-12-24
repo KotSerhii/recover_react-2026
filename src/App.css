@@ -1,1 +1,7 @@
 @import "tailwindcss";
+li{
+    background-color: aqua;
+    font-size: 21px;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
